@@ -1,0 +1,227 @@
+{
+  "cards": {
+    "pt": [
+      {
+        "id": "portal_interno",
+        "number": 1,
+        "name": "Portal Interno",
+        "image": "src/assets/cards/pt/1_pt.jpg",
+        "description": "A gateway to inner wisdom and self-discovery"
+      },
+      {
+        "id": "fogo_divino",
+        "number": 2,
+        "name": "Fogo Divino",
+        "image": "/src/assets/cards/pt/2_pt.jpg",
+        "description": "Divine fire that illuminates and transforms"
+      },
+      {
+        "id": "crianca_interior",
+        "number": 3,
+        "name": "Criança Interior",
+        "image": "/src/assets/cards/pt/3_pt.jpg",
+        "description": "The pure essence of your inner child"
+      },
+      {
+        "id": "para_la_do_veu",
+        "number": 4,
+        "name": "Para Lá do Véu",
+        "image": "/src/assets/cards/pt/4_pt.jpg",
+        "description": "Beyond the veil of ordinary perception"
+      },
+      {
+        "id": "redimensionar",
+        "number": 5,
+        "name": "Redimensionar",
+        "image": "/src/assets/cards/pt/5_pt.jpg",
+        "description": "Reshaping and transforming your reality"
+      },
+      {
+        "id": "perola_preciosa",
+        "number": 6,
+        "name": "Pérola Preciosa",
+        "image": "/src/assets/cards/pt/6_pt.jpg",
+        "description": "A precious pearl of wisdom and beauty"
+      },
+      {
+        "id": "kawa",
+        "number": 7,
+        "name": "Kawa",
+        "image": "/src/assets/cards/pt/7_pt.jpg",
+        "description": "Sacred ceremony and ritual connection"
+      },
+      {
+        "id": "intencao_clara",
+        "number": 8,
+        "name": "Intenção Clara",
+        "image": "/src/assets/cards/pt/8_pt.jpg",
+        "description": "Clear intention manifesting into reality"
+      },
+      {
+        "id": "equilibrio_harmonia",
+        "number": 9,
+        "name": "Equilíbrio & Harmonia",
+        "image": "/src/assets/cards/pt/9_pt.jpg",
+        "description": "Perfect balance and harmonious flow"
+      },
+      {
+        "id": "luz_amor",
+        "number": 10,
+        "name": "Luz & Amor",
+        "image": "/src/assets/cards/pt/10_pt.jpg",
+        "description": "Divine light and unconditional love"
+      }
+    ],
+    "en": [
+      {
+        "id": "internal_portal",
+        "number": 1,
+        "name": "Internal Portal",
+        "image": "/src/assets/cards/en/1_en.jpg",
+        "description": "A gateway to inner wisdom and self-discovery"
+      },
+      {
+        "id": "divine_fire",
+        "number": 2,
+        "name": "Divine Fire",
+        "image": "/src/assets/cards/en/2_en.jpg",
+        "description": "Divine fire that illuminates and transforms"
+      },
+      {
+        "id": "inner_child",
+        "number": 3,
+        "name": "Inner Child",
+        "image": "/src/assets/cards/en/3_en.jpg",
+        "description": "The pure essence of your inner child"
+      },
+      {
+        "id": "beyond_veil",
+        "number": 4,
+        "name": "Beyond The Veil",
+        "image": "/src/assets/cards/en/4_en.jpg",
+        "description": "Beyond the veil of ordinary perception"
+      },
+      {
+        "id": "resize",
+        "number": 5,
+        "name": "Resize",
+        "image": "/src/assets/cards/en/5_en.jpg",
+        "description": "Reshaping and transforming your reality"
+      },
+      {
+        "id": "precious_pearl",
+        "number": 6,
+        "name": "Precious Pearl",
+        "image": "/src/assets/cards/en/6_en.jpg",
+        "description": "A precious pearl of wisdom and beauty"
+      },
+      {
+        "id": "rage",
+        "number": 7,
+        "name": "Rage",
+        "image": "/src/assets/cards/en/7_en.jpg",
+        "description": "Transformative anger and passionate energy"
+      },
+      {
+        "id": "clear_intention",
+        "number": 8,
+        "name": "Clear Intention",
+        "image": "/src/assets/cards/en/8_en.jpg",
+        "description": "Clear intention manifesting into reality"
+      },
+      {
+        "id": "balance_harmony",
+        "number": 9,
+        "name": "Balance & Harmony",
+        "image": "/src/assets/cards/en/9_en.jpg",
+        "description": "Perfect balance and harmonious flow"
+      },
+      {
+        "id": "light_love",
+        "number": 10,
+        "name": "Light & Love",
+        "image": "/src/assets/cards/en/10_en.jpg",
+        "description": "Divine light and unconditional love"
+      }
+    ],
+    "es": [
+      {
+        "id": "portal_interior",
+        "number": 1,
+        "name": "Portal Interior",
+        "image": "/src/assets/cards/es/1_es.jpg",
+        "description": "Una puerta hacia la sabiduría interior y el autodescubrimiento"
+      },
+      {
+        "id": "fuego_divino",
+        "number": 2,
+        "name": "Fuego Divino",
+        "image": "/src/assets/cards/es/2_es.jpg",
+        "description": "Fuego divino que ilumina y transforma"
+      },
+      {
+        "id": "nino_interior",
+        "number": 3,
+        "name": "Niño Interior",
+        "image": "/src/assets/cards/es/3_es.jpg",
+        "description": "La esencia pura de tu niño interior"
+      },
+      {
+        "id": "mas_alla_velo",
+        "number": 4,
+        "name": "Más Allá del Velo",
+        "image": "/src/assets/cards/es/4_es.jpg",
+        "description": "Más allá del velo de la percepción ordinaria"
+      },
+      {
+        "id": "redimensionar",
+        "number": 5,
+        "name": "Redimensionar",
+        "image": "/src/assets/cards/es/5_es.jpg",
+        "description": "Reformando y transformando tu realidad"
+      },
+      {
+        "id": "perla_preciosa",
+        "number": 6,
+        "name": "Perla Preciosa",
+        "image": "/src/assets/cards/es/6_es.jpg",
+        "description": "Una perla preciosa de sabiduría y belleza"
+      },
+      {
+        "id": "kawa",
+        "number": 7,
+        "name": "Kawa",
+        "image": "/src/assets/cards/es/7_es.jpg",
+        "description": "Ceremonia sagrada y conexión ritual"
+      },
+      {
+        "id": "intencion_clara",
+        "number": 8,
+        "name": "Intención Clara",
+        "image": "/src/assets/cards/es/8_es.jpg",
+        "description": "Intención clara manifestándose en realidad"
+      },
+      {
+        "id": "equilibrio_armonia",
+        "number": 9,
+        "name": "Equilibrio y Armonía",
+        "image": "/src/assets/cards/es/9_es.jpg",
+        "description": "Equilibrio perfecto y flujo armonioso"
+      },
+      {
+        "id": "luz_amor",
+        "number": 10,
+        "name": "Luz y Amor",
+        "image": "/src/assets/cards/es/10_es.jpg",
+        "description": "Luz divina y amor incondicional"
+      }
+    ]
+  },
+  "metadata": {
+    "version": "1.0",
+    "totalCards": 10,
+    "languages": ["pt", "en", "es"],
+    "cardBack": "/src/assets/card-back.png"
+  }
+}
+
